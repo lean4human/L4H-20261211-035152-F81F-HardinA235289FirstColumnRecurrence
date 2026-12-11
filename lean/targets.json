@@ -24,6 +24,30 @@
           "value": "这条带符号的三阶递推允许由前三项确定其后所有两列数组的计数。"
         }
       },
+      "review": {
+        "boundary_cases": "The offset excludes index zero from the source sequence. Three lags therefore first apply at index four, represented by m equal to zero. The initial counts at indices one, two and three are the lag values in that first equality.",
+        "correspondence": {
+          "conclusion": "The original equality links the current first-column count to the preceding three counts with coefficients two, three, and negative six in that order. The frozen proposition states exactly this equality over the integers.",
+          "correspondence": "The arbitrary natural number m gives the original left index m plus four. The three right indices become m plus three, m plus two and m plus one, so all and only the admissible recurrence instances are covered.",
+          "definitions": "The first column fixes the width parameter at one, hence there are two array columns. Finite row and column positions and the four digits define the array, and the cardinality counts just those fillings satisfying the absolute difference rule.",
+          "hypotheses": "The sequence is indexed by positive row parameters, the recurrence starts in row four, and each contiguous block must meet the integer condition. There are no further restrictions on entries, parity, or ordering.",
+          "reviewer": "site-review-2bmB9W_wSJ4JeqUBZl_90R4cM2obH1enZMo8_gKRrJc",
+          "scope": "Hardin lists the first-column identity explicitly under the empirical heading. It is separate from the uniform sixth-order rule, the seven-lag diagonal rule and the alphabet comparison, while transposition makes the first-row version equivalent.",
+          "source_statement": "The formula for column one in the empirical Formula section of OEIS A235289 gives the third-order recurrence. The entry heading supplies the rectangular array definition, and the offset starts each table index at one."
+        },
+        "dependencies": "The target uses the Mathlib finite index, natural cardinality, and integer absolute value definitions. It assumes no upstream result. The proof can use the fixed public array count and profile identities after specializing the width to two.",
+        "domains": "The table index is a positive integer, represented in the statement by a shifted natural number. Arrays have finitely many indexed positions with digits zero through three. The block sums, differences, and recurrence are interpreted over the integers.",
+        "evidence": {
+          "audit_sha256": "ec0428aba1b0408c8336c88b9cfbde05903d48773c0e079ee8739de6f7e34b53",
+          "owner_pull_request": 1,
+          "proposal_sha256": "8ab473a9fde33ed2721216e3d600f083c3df5bd44fc6b563d238e83d2c64ee1b"
+        },
+        "nonvacuity": "A two-column array whose rows alternate between zero followed by two and two followed by zero satisfies the block rule at every height in the claim. The source also displays positive first-column counts, starting with twenty, forty and sixty-eight.",
+        "preparer": "site-publication-c999a1c40710d4e464eefa166a222099f2a616be",
+        "reviewer": "site-review-2bmB9W_wSJ4JeqUBZl_90R4cM2obH1enZMo8_gKRrJc",
+        "source_sha256": "0967f8b680573aa5dd901cd2bdefc51b35e47d1d09beea5006fec17b2bae6114",
+        "target_digest": "af206c47419ae11b963a63de304bc4fd77b9c9859c3ccbec20fd67fb1dee5b77"
+      },
       "source": {
         "authors": [
           "R. H. Hardin"
@@ -34,7 +58,7 @@
         "revision": "c999a1c40710d4e464eefa166a222099f2a616be",
         "sha256": "0967f8b680573aa5dd901cd2bdefc51b35e47d1d09beea5006fec17b2bae6114"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "af206c47419ae11b963a63de304bc4fd77b9c9859c3ccbec20fd67fb1dee5b77"
     }
   }
