@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-035152-F81F-HardinA235289FirstColumnRecurrence",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For each positive integer $n$, let $b(n)=T(n,1)$ count the indexed $(n+1)\\times 2$ arrays with entries in $\\{0,1,2,3\\}$ such that every contiguous $2\\times 2$ block $\\begin{pmatrix} x & y \\\\ z & w \\end{pmatrix}$ satisfies $|x+w-y-z|=4$.\n\nDoes the identity\n$$\nb(n)=2b(n-1)+3b(n-2)-6b(n-3)\n$$\nhold for every integer $n\\ge 4$?",
+          "title": "Hardin’s third-order recurrence for the first column of OEIS A235289",
+          "value": "The first three terms determine all the later two-column counts through a signed recurrence of order three."
+        },
+        "zh": {
+          "statement": "对每个正整数 $n$，令 $b(n)=T(n,1)$ 为满足下述条件的带位置索引的 $(n+1)\\times 2$ 数组个数。数组元素取自 $\\{0,1,2,3\\}$，且每个连续的 $2\\times 2$ 子块 $\\begin{pmatrix} x & y \\\\ z & w \\end{pmatrix}$ 都满足 $|x+w-y-z|=4$。\n\n对每个整数 $n\\ge 4$，是否都有\n$$\nb(n)=2b(n-1)+3b(n-2)-6b(n-3)\n$$\n成立？",
+          "title": "Hardin 关于 OEIS A235289 首列的三阶递推",
+          "value": "这条带符号的三阶递推允许由前三项确定其后所有两列数组的计数。"
+        }
+      },
+      "source": {
+        "authors": [
+          "R. H. Hardin"
+        ],
+        "locator": "The entry heading defines the rectangular count and the Offset section gives its starting index. In the Formula section, the line for the first column immediately follows the diagonal formula under the empirical heading.",
+        "path": "README.md",
+        "prior_credit": "Hardin is credited with the empirical formula. The TrureTuring proof of the diagonal recurrence establishes a formula for the two-column count and the shift law for its alternating-product term. These identities imply the first-column recurrence.",
+        "revision": "c999a1c40710d4e464eefa166a222099f2a616be",
+        "sha256": "0967f8b680573aa5dd901cd2bdefc51b35e47d1d09beea5006fec17b2bae6114"
+      },
+      "state": "preparing",
+      "target_digest": "af206c47419ae11b963a63de304bc4fd77b9c9859c3ccbec20fd67fb1dee5b77"
+    }
+  }
 }
