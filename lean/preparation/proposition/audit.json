@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At the source index one, the domain has two rows and two columns. No one-row or empty array contributes a recurrence term.",
+      "clause": "indexed-arrays",
+      "conclusion": "The cardinality of the subtype is the source count for column one, converted to an integer for the later signed equation.",
+      "definitions": "The source dimensions become n plus one rows and two columns. Lean represents each filling as a function on those indexed positions with values in the four-element finite type.",
+      "dependencies": "The finite index types and natural cardinality suffice for the count. The target does not depend on an assumed value or an upstream formula.",
+      "hypotheses": "Each entry lies in the four-digit alphabet from zero through three. The legality rule is imposed by the subtype in the count.",
+      "nonvacuity": "For the smallest source index, the block with main diagonal zero and antidiagonal two at both positions is a legitimate filling.",
+      "quantifiers": "The defining count is required for every positive row index and specializes the second table index to one.",
+      "scope_and_credit": "The rectangular count is defined in the heading of Hardin’s A235289 entry. The source column fixes the second index, and rows and columns retain their original positions.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A two-row filling has exactly one block. At larger heights the last start row is followed by the final array row and is included by the finite successor index.",
+      "clause": "contiguous-block-rule",
+      "conclusion": "The predicate admits precisely the fillings in which all such contiguous blocks meet the original difference requirement.",
+      "definitions": "The top left and bottom right entries form the main diagonal sum. The top right and bottom left form the other sum. Integer natural absolute value returns the magnitude of their difference.",
+      "dependencies": "The local test uses the adjacent finite-index embeddings and integer absolute value. It does not need the later reduction to row profiles.",
+      "hypotheses": "The rule tests magnitude four for each block, so either sign of the difference is allowed. The cast to integers precedes subtraction.",
+      "nonvacuity": "Alternating the two rows with entries zero and two in opposing order gives alternating signed differences of magnitude four for any positive row index.",
+      "quantifiers": "Lean ranges over every possible start row and the unique adjacent column pair. The successor indices supply the second row and column of each contiguous block.",
+      "scope_and_credit": "The block condition is in the definition of A235289. It applies to adjacent rows and columns and maintains the stress value four throughout.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The shift zero gives the equality at index four using indices three, two and one. The auxiliary count at natural index zero never appears in the obligation.",
+      "clause": "index-and-integer-domain",
+      "conclusion": "The negative coefficient acts in integer arithmetic, so the formal statement does not replace signed subtraction with truncated subtraction on natural numbers.",
+      "definitions": "Array coordinates are part of each counted function. The computed natural cardinality is embedded in the integers, and cell values are also embedded before forming the block difference.",
+      "dependencies": "Finite array indexing and the integer cast implement the manuscript assumptions directly. There is no imported statement about the recurrence in the target.",
+      "hypotheses": "The first-column offset and the presence of three preceding terms set the lower recurrence bound at four. No independent positivity or parity condition is needed on the shift.",
+      "nonvacuity": "The natural shift zero is included, and the source’s first four counts are twenty, forty, sixty-eight and one hundred thirty-six.",
+      "quantifiers": "The offset starts at one, and every integer left index from four onward is represented by exactly one natural shift m. All lagged indices are positive.",
+      "scope_and_credit": "The offset is from the original entry. The lower bound is its consequence for a three-lag formula, not a separately dated assertion by Hardin.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first source equality at index four compares one hundred thirty-six with the signed combination of sixty-eight, forty and twenty. The Lean shift zero gives this same instance.",
+      "clause": "third-order-identity",
+      "conclusion": "The coefficients on the first, second and third lag are respectively two, three and negative six. The positive proposition is the equality asked for in the manuscript.",
+      "definitions": "Each term is the same fixed two-column count. The left shift of four and the consecutive right shifts of three, two and one preserve the three lag positions.",
+      "dependencies": "The fixed target states the equality using the literal count alone. The later width-two count and alternating-term shift supply proof evidence, and are not assumptions of the equality.",
+      "hypotheses": "The legal arrays are the position-indexed four-symbol arrays in the preceding definition. The equality has no additional premises.",
+      "nonvacuity": "The equality applies to an infinite sequence of concrete finite counts. The displayed first-column values from the original table include all terms of the first instance.",
+      "quantifiers": "The equality is asserted for every natural shift, giving all original indices starting at four with no upper, parity or case restriction.",
+      "scope_and_credit": "Hardin states this exact cubic recurrence separately in the first-column formula line. The later TrureTuring proof gives ingredients implying the full claim and receives prior-solution credit.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "8ab473a9fde33ed2721216e3d600f083c3df5bd44fc6b563d238e83d2c64ee1b",
+  "repository": "lean4human/L4H-20261211-035152-F81F-HardinA235289FirstColumnRecurrence",
+  "reviewer_operation": "site-review-2bmB9W_wSJ4JeqUBZl_90R4cM2obH1enZMo8_gKRrJc",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The A235289 heading defines the indexed rectangular arrays over the four-symbol alphabet with absolute diagonal-sum difference four at each contiguous square. Its offset and first-column Formula line specify the positive sequence and the signed three-lag identity. The shift from a natural parameter covers exactly the source’s recurrence domain from four onward. The corresponding frozen excerpts and Lean fragments account for the full independent empirical assertion, including its hypotheses and its positive direction.",
+  "source_digest": "0967f8b680573aa5dd901cd2bdefc51b35e47d1d09beea5006fec17b2bae6114",
+  "target_id": "proposition"
+}
