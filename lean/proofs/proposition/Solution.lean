@@ -63,7 +63,8 @@ private theorem profileCubic (p : Profile 1) (h : ℕ) :
       3 * signedProfileCount p (h + 1) - 6 * signedProfileCount p h := by
   have hflip : b (flip p) = 3 - (p 0).val := by
     rw [fiberCard]
-    simp only [flip, Fin.val_rev]
+    simp only [D5.S3.Combinatorics.TraceAvoidingArrays.Recurrence.HardinA235289Recurrence.flip,
+      Fin.val_rev]
     have hp := (p 0).isLt
     omega
   by_cases hmid : (p 0).val = 1
